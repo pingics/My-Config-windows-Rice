@@ -1,4 +1,4 @@
-# My-Config-windows-Rice
+# My Config windows Rice
 MY conf
 
 <img width="1727" height="1079" alt="image" src="https://github.com/user-attachments/assets/1d72f708-6bbb-42bf-bfa4-eeeda7b9f9e0" />
