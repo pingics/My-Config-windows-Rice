@@ -1,0 +1,1133 @@
+2026-11-28 23:17:53,560 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:17:53,560 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:17:53,560 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:19:17,620 [INFO] [MainThread] [root/welcome.py:906]: Created config file at C:\Users\PC\.config\yasb\config.yaml
+2026-11-28 23:19:17,620 [INFO] [MainThread] [root/welcome.py:915]: Created styles file at C:\Users\PC\.config\yasb\styles.css
+2026-11-28 23:19:18,304 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:19:18,330 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:19:18,372 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:19:18,442 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:19:18,442 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-11-28 23:19:18,442 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:19:18,445 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:19:18,445 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:19:18,466 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:19:18,485 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:19:18,522 [INFO] [MainThread] [root/open_meteo.py:135]: No saved location for open_meteo. Awaiting user setup.
+2026-11-28 23:19:26,590 [WARNING] [MainThread] [glazewm_client/client.py:134]: WebSocket error: SocketError.ConnectionRefusedError. Reconnecting...
+2026-11-28 23:19:27,456 [INFO] [MainThread] [root/controller.py:22]: Reloading Bar from context menu...
+2026-11-28 23:19:27,563 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:19:27,614 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:19:27,619 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-11-28 23:19:27,620 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:19:27,621 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:19:27,629 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:19:28,015 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:19:28,016 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:19:28,016 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:19:28,452 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:19:28,478 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:19:28,506 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:19:28,597 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:19:28,597 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-11-28 23:19:28,598 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:19:28,601 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:19:28,605 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:19:28,617 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:19:28,619 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:19:28,653 [INFO] [MainThread] [root/open_meteo.py:135]: No saved location for open_meteo. Awaiting user setup.
+2026-11-28 23:19:36,719 [WARNING] [MainThread] [glazewm_client/client.py:134]: WebSocket error: SocketError.ConnectionRefusedError. Reconnecting...
+2026-11-28 23:24:22,136 [INFO] [Thread-9 (poll_for_token)] [root/auth.py:38]: GitHubAuth token saved successfully.
+2026-11-28 23:26:39,734 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:26:39,734 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:26:39,842 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:26:39,865 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:26:39,870 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-11-28 23:26:39,874 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:26:39,875 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:26:39,885 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:26:40,565 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:26:40,566 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:26:40,566 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:26:40,599 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:26:40,735 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:26:40,744 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:26:40,752 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=13)
+2026-11-28 23:26:40,753 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=25)
+2026-11-28 23:26:40,802 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:26:40,803 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:26:40,819 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:26:40,840 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:26:40,857 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:26:40,870 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:26:41,065 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:26:41,105 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:26:41,105 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:26:41,105 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:26:41,105 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:26:41,105 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:26:41,122 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:26:41,122 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:26:41,133 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:26:41,139 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:26:41,200 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:26:41,208 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:26:41,267 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:26:41,270 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:26:41,270 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:26:41,271 [DEBUG] [Dummy-9] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:26:41,272 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:26:41,272 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:26:41,272 [DEBUG] [Dummy-9] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:26:41,289 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:26:41,293 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:26:41,310 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:26:41,310 [DEBUG] [MainThread] [systray_widget/systray.py:630]: State file not found.
+2026-11-28 23:26:41,528 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:26:41,528 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:26:59,205 [WARNING] [MainThread] [root/manager.py:130]: Invalid image path: C:/Users/amn/Pictures
+2026-11-28 23:26:59,205 [WARNING] [MainThread] [root/manager.py:137]: No wallpapers found in ['C:/Users/amn/Pictures']
+2026-11-28 23:26:59,945 [WARNING] [MainThread] [root/manager.py:130]: Invalid image path: C:/Users/amn/Pictures
+2026-11-28 23:26:59,945 [WARNING] [MainThread] [root/manager.py:137]: No wallpapers found in ['C:/Users/amn/Pictures']
+2026-11-28 23:27:10,520 [WARNING] [MainThread] [root/manager.py:130]: Invalid image path: C:/Users/amn/Pictures
+2026-11-28 23:27:10,520 [WARNING] [MainThread] [root/manager.py:137]: No wallpapers found in ['C:/Users/amn/Pictures']
+2026-11-28 23:28:05,640 [INFO] [MainThread] [root/utils.py:401]: YASB added to startup
+2026-11-28 23:31:31,216 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:31:31,217 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:31:31,320 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:31:31,320 [DEBUG] [CLIPipeServer] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:31:31,391 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:31:31,392 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:31:31,392 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:31:31,393 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:31:31,400 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+Windows fatal exception: code 0x80010108
+
+Thread 0x00000aa0 [Thread-8] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006518 [Thread-10] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000500c (most recent call first):
+  <no Python frame>
+
+Thread 0x00006c50 [BrightnessDDCPoll] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00002818 [BrightnessPolicy] (most recent call first):
+2026-11-28 23:31:31,429 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005d14 [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 2026-11-28 23:31:31,430 [DEBUG] [MainThread] [systray_widget/systray.py:610]: State file not found.
+316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x00006ae0 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00003628 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000270c (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 613 in save_state
+  File "main.py", line 118 in main_async
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\events.py", line 94 in _run
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 307 in timerEvent
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+Windows fatal exception: code 0x80010108
+
+Thread 0x00000aa0 [Thread-8] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006518 [Thread-10] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000500c (most recent call first):
+  <no Python frame>
+
+Thread 0x00006c50 [BrightnessDDCPoll] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00002818 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005d14 [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x00006ae0 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x00003628 [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000270c (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 613 in save_state
+  File "main.py", line 118 in main_async
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\events.py", line 94 in _run
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 307 in timerEvent
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-11-28 23:31:31,434 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:31:32,165 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:31:32,166 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:31:32,166 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:31:32,199 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:31:32,337 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:31:32,346 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:31:32,356 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=14)
+2026-11-28 23:31:32,357 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=26)
+2026-11-28 23:31:32,406 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:31:32,407 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:31:32,422 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:31:32,442 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:31:32,460 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:31:32,474 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:31:32,686 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:31:32,688 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:31:32,689 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:31:32,689 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:31:32,689 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:31:32,689 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:31:32,700 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:31:32,700 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:31:32,710 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:31:32,714 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:31:32,780 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:31:32,799 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:31:32,872 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:31:32,877 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:31:32,877 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:31:32,877 [DEBUG] [Dummy-8] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:31:32,877 [DEBUG] [Dummy-8] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:31:32,879 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:31:32,879 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:31:32,896 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:31:32,896 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:31:32,921 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:31:33,128 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:31:33,128 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:35:07,910 [DEBUG] [Thread-9] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:35:07,924 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:35:08,036 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:35:08,036 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:35:08,044 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:35:08,124 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:35:08,127 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:35:08,127 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:35:08,127 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:35:08,139 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:35:08,147 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:35:08,150 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:35:08,500 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:35:08,500 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:35:08,500 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:35:08,536 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:35:08,682 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:35:08,691 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:35:08,702 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=15)
+2026-11-28 23:35:08,703 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=27)
+2026-11-28 23:35:08,750 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:35:08,751 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:35:08,766 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:35:08,785 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:35:08,802 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:35:08,815 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:35:09,042 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:35:09,044 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:35:09,045 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:35:09,045 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:35:09,045 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:35:09,049 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:35:09,055 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:35:09,055 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:35:09,066 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:35:09,070 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:35:09,137 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:35:09,156 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:35:09,237 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:35:09,240 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:35:09,241 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:35:09,243 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:35:09,243 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:35:09,243 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:35:09,243 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:35:09,259 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:35:09,263 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:35:09,282 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:35:09,491 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:35:09,491 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:35:18,903 [WARNING] [MainThread] [wallpaper_engine/engine.py:335]: Could not locate WorkerW. Wallpaper animation skipped. (Windows OS animation must be enabled.)
+2026-11-28 23:35:22,770 [WARNING] [MainThread] [wallpaper_engine/engine.py:335]: Could not locate WorkerW. Wallpaper animation skipped. (Windows OS animation must be enabled.)
+2026-11-28 23:35:26,864 [WARNING] [MainThread] [wallpaper_engine/engine.py:335]: Could not locate WorkerW. Wallpaper animation skipped. (Windows OS animation must be enabled.)
+2026-11-28 23:35:36,752 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:35:36,752 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:35:36,853 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:35:36,853 [DEBUG] [CLIPipeServer] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:35:36,883 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:35:36,888 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:35:36,888 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:35:36,888 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:35:36,898 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:35:36,916 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:35:36,918 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:35:37,559 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:35:37,560 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:35:37,560 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:35:37,598 [ERROR] [MainThread] [root/css_processor.py:47]: CSSProcessor Error 'C:\Users\PC\.config\yasb\yasb_colors.css': [Errno 2] No such file or directory: 'C:\\Users\\PC\\.config\\yasb\\yasb_colors.css'
+2026-11-28 23:35:37,963 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:35:37,976 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:35:38,002 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:35:38,031 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:35:38,039 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:35:38,047 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:35:38,153 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:35:38,153 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-11-28 23:35:38,153 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-11-28 23:35:38,153 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:35:38,154 [ERROR] [MainThread] [root/css_processor.py:47]: CSSProcessor Error 'c:\users\pc\.config\yasb\yasb_colors.css': [Errno 2] No such file or directory: 'c:\\users\\pc\\.config\\yasb\\yasb_colors.css'
+2026-11-28 23:35:38,156 [INFO] [Dummy-8] [root/event_listener.py:77]: Created named pipe yasb-08d04147-eb7c-11f1-ad33-acf23c11d294
+2026-11-28 23:35:38,156 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:35:38,156 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:35:38,160 [INFO] [MainThread] [system_colors/system_colors.py:59]: System Colors Service started.
+2026-11-28 23:35:38,169 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:35:38,171 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:35:38,176 [WARNING] [Dummy-8] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-11-28 23:35:57,378 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:35:57,379 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:35:57,488 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:35:57,514 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:35:57,519 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-11-28 23:35:57,523 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-11-28 23:35:57,525 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:35:57,525 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:35:57,569 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:35:57,570 [INFO] [MainThread] [system_colors/system_colors.py:69]: System Colors Service stopped.
+2026-11-28 23:35:58,290 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:35:58,290 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:35:58,290 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:35:58,403 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:35:58,602 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:35:58,605 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-11-28 23:35:58,605 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-11-28 23:35:58,605 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:35:58,606 [INFO] [Dummy-5] [root/event_listener.py:77]: Created named pipe yasb-1500f17e-eb7c-11f1-ad58-acf23c11d294
+2026-11-28 23:35:58,609 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:35:58,609 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:35:58,624 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:35:58,628 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:35:58,629 [WARNING] [Dummy-5] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-11-28 23:35:58,638 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:36:09,812 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:36:09,812 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:36:09,926 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:36:09,951 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-11-28 23:36:09,956 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-11-28 23:36:09,958 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:36:09,959 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:36:09,961 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:36:09,964 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:36:10,623 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:36:10,623 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:36:10,623 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:36:10,830 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:36:11,067 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:137]: BluetoothManager started...
+2026-11-28 23:36:11,083 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:36:11,108 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:36:11,202 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:36:11,206 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:36:11,207 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:36:11,236 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:36:22,200 [ERROR] [MainThread] [wifi_widget/wifi_managers.py:356]: Error scanning for WiFi networks: Accès refusé.
+2026-11-28 23:36:23,784 [ERROR] [MainThread] [wifi_widget/wifi_managers.py:356]: Error scanning for WiFi networks: Accès refusé.
+2026-11-28 23:36:36,152 [ERROR] [MainThread] [wifi_widget/wifi_managers.py:356]: Error scanning for WiFi networks: Accès refusé.
+2026-11-28 23:36:52,407 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:36:52,408 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:36:52,520 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:36:52,552 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:36:52,568 [INFO] [MainThread] [bluetooth_widget/bluetooth_managers.py:151]: BluetoothManager stopped...
+2026-11-28 23:36:53,208 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:36:53,209 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:36:53,209 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:36:53,360 [ERROR] [MainThread] [root/weather.py:40]: API key or location is missing. Please provide a valid API key and location.
+2026-11-28 23:36:53,377 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:36:53,406 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:36:53,590 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:36:53,590 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-11-28 23:36:53,591 [INFO] [Dummy-5] [root/event_listener.py:77]: Created named pipe yasb-35c70de3-eb7c-11f1-95c0-acf23c11d294
+2026-11-28 23:36:53,591 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:36:53,591 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:36:53,604 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:36:53,607 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:36:53,610 [WARNING] [Dummy-5] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-11-28 23:37:07,190 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:37:07,190 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:37:07,303 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:37:07,336 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:37:07,336 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:37:07,339 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-11-28 23:37:07,342 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:37:07,999 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:37:07,999 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:37:08,000 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:37:08,320 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:37:08,363 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:37:08,436 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-11-28 23:37:08,437 [INFO] [MainThread] [root/bar_manager.py:106]: Starting SystemEventListener...
+2026-11-28 23:37:08,438 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:37:08,438 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:37:08,464 [INFO] [Dummy-8] [root/event_listener.py:77]: Created named pipe yasb-3ea076b2-eb7c-11f1-8f6e-acf23c11d294
+2026-11-28 23:37:08,465 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:37:08,476 [WARNING] [Dummy-8] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-11-28 23:37:09,030 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:37:09,030 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:37:19,048 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:37:19,048 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:37:29,064 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:37:29,064 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:37:32,219 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:37:32,219 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:37:32,333 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:37:32,358 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-11-28 23:37:32,363 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping SystemEventListener...
+2026-11-28 23:37:33,028 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:37:33,029 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:37:33,029 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:37:33,190 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:37:33,231 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:37:33,479 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:37:33,524 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:37:33,531 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:37:33,560 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:37:33,675 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:37:33,678 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:37:33,678 [INFO] [MainThread] [root/bar_manager.py:106]: Starting KomorebiEventListener...
+2026-11-28 23:37:33,678 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:37:33,679 [INFO] [Dummy-7] [root/event_listener.py:77]: Created named pipe yasb-4dabfbdc-eb7c-11f1-b93d-acf23c11d294
+2026-11-28 23:37:33,681 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:37:33,681 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:37:33,685 [INFO] [MainThread] [system_colors/system_colors.py:59]: System Colors Service started.
+2026-11-28 23:37:33,701 [INFO] [Dummy-10] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:37:33,704 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:37:33,707 [WARNING] [Dummy-7] [root/event_listener.py:164]: Komorebi failed to subscribe named pipe. Komorebi is not running, please start Komorebi.
+2026-11-28 23:37:54,583 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:37:54,584 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:37:54,684 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:37:54,709 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:37:54,714 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping KomorebiEventListener...
+2026-11-28 23:37:54,717 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:37:54,717 [INFO] [Dummy-10] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:37:54,719 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:37:54,728 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:37:54,729 [INFO] [MainThread] [system_colors/system_colors.py:69]: System Colors Service stopped.
+2026-11-28 23:37:55,395 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:37:55,396 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:37:55,396 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:37:55,790 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:37:55,820 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:37:55,844 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:37:55,912 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:37:55,916 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:37:55,917 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:37:55,917 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:37:55,956 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:37:55,961 [INFO] [Dummy-7] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:37:56,371 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:37:56,371 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:38:06,387 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:38:06,387 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:38:07,079 [WARNING] [MainThread] [root/weather.py:110]: Weather data is not yet available.
+2026-11-28 23:38:16,393 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:38:16,393 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:38:26,415 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:38:26,415 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:38:35,209 [WARNING] [MainThread] [root/weather.py:110]: Weather data is not yet available.
+2026-11-28 23:38:36,428 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:38:36,428 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:38:46,450 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:38:46,450 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:38:56,454 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:38:56,454 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:39:06,478 [ERROR] [MainThread] [root/api.py:84]: Weather response error 401: API key is invalid.
+2026-11-28 23:39:06,478 [WARNING] [MainThread] [root/weather.py:565]: Error processing weather data: Weather data is empty.. Retrying fetch in 10 seconds.
+2026-11-28 23:39:12,638 [INFO] [CLIPipeServer] [cli_server/server.py:219]: CLI server received command: stop
+2026-11-28 23:39:12,639 [INFO] [CLIPipeServer] [root/controller.py:44]: Exiting Application from CLI...
+2026-11-28 23:39:12,744 [INFO] [CLIPipeServer] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:39:12,778 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:39:12,778 [INFO] [Dummy-7] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:39:12,782 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:39:12,789 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:39:13,450 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:39:13,450 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:39:13,451 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:39:13,484 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:39:13,620 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:39:13,629 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:39:13,639 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=16)
+2026-11-28 23:39:13,640 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=28)
+2026-11-28 23:39:13,686 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:39:13,686 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:39:13,687 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:39:13,719 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:39:13,737 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:39:13,750 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:39:13,961 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:39:13,963 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:39:13,964 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:39:13,964 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:39:13,964 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:39:13,964 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:39:13,974 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:39:13,974 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:39:13,984 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:39:13,990 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:39:14,054 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:39:14,060 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:39:14,111 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:39:14,114 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:39:14,114 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:39:14,115 [DEBUG] [Dummy-8] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:39:14,115 [DEBUG] [Dummy-8] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:39:14,116 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:39:14,117 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:39:14,141 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:39:14,141 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:39:14,164 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:39:14,379 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:39:14,379 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:40:57,568 [DEBUG] [Thread-9] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:40:57,582 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:40:57,695 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:40:57,695 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:40:57,703 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:40:57,760 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:40:57,761 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:40:57,762 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:40:57,762 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:40:57,765 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:40:57,767 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:40:57,769 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:40:58,126 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:40:58,126 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:40:58,127 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:40:58,164 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:40:58,308 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:40:58,317 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:40:58,333 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=17)
+2026-11-28 23:40:58,336 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=29)
+2026-11-28 23:40:58,384 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:40:58,385 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:40:58,386 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:40:58,425 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:40:58,444 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:40:58,463 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:40:58,698 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:40:58,699 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:40:58,701 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:40:58,701 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:40:58,701 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:40:58,701 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:40:58,717 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:40:58,717 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:40:58,727 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:40:58,731 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:40:58,802 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:40:58,804 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:40:58,898 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:40:58,902 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:40:58,902 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:40:58,903 [DEBUG] [Dummy-9] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:40:58,904 [DEBUG] [Dummy-9] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:40:58,904 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:40:58,904 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:40:58,917 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:40:58,922 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:40:58,938 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:40:59,146 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:40:59,146 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:42:15,208 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:42:15,222 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:42:15,335 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:42:15,335 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:42:15,343 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:42:15,371 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:42:15,379 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:42:15,379 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:42:15,379 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:42:15,391 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:42:15,394 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:42:15,396 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:42:15,728 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:42:15,729 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:42:15,729 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:42:15,761 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:42:15,891 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:42:15,899 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:42:15,908 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=18)
+2026-11-28 23:42:15,909 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=30)
+2026-11-28 23:42:15,957 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:42:15,957 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:42:15,958 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:42:15,993 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:42:16,010 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:42:16,023 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:42:16,209 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:42:16,211 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:42:16,215 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:42:16,215 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:42:16,215 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:42:16,215 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:42:16,222 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:42:16,222 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:42:16,232 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:42:16,236 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:42:16,302 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:42:16,303 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:42:16,373 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:42:16,375 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:42:16,375 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:42:16,377 [DEBUG] [Dummy-9] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:42:16,377 [DEBUG] [Dummy-9] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:42:16,378 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:42:16,378 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:42:16,403 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:42:16,403 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:42:16,424 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:42:16,632 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:42:16,632 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:42:20,772 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:42:20,785 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:42:20,893 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:42:20,893 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:42:20,901 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:42:20,928 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:42:20,934 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:42:20,935 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:42:20,935 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:42:20,947 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+2026-11-28 23:42:20,950 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:42:20,952 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:42:21,282 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:42:21,282 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:42:21,283 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:42:21,314 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:42:21,447 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:42:21,456 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:42:21,465 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=19)
+2026-11-28 23:42:21,466 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=31)
+2026-11-28 23:42:21,511 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:42:21,511 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:42:21,512 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:42:21,544 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:42:21,560 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:42:21,577 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:42:21,763 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:42:21,766 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:42:21,770 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:42:21,770 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:42:21,770 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:42:21,770 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:42:21,777 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:42:21,777 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:42:21,786 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:42:21,792 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:42:21,857 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:42:21,862 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:42:21,973 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:186]: TaskbarWindowManager is starting...
+2026-11-28 23:42:21,977 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:42:21,977 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:42:21,977 [DEBUG] [Dummy-8] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:42:21,977 [DEBUG] [Dummy-8] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:42:21,979 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:42:21,979 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:42:21,994 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:42:21,994 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:42:22,017 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:42:22,222 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:42:22,222 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:43:47,534 [DEBUG] [Thread-9] [root/watcher.py:88]: Stylesheet modified: c:\users\pc\.config\yasb\styles.css
+2026-11-28 23:44:07,744 [DEBUG] [Thread-9] [root/watcher.py:88]: Stylesheet modified: c:\users\pc\.config\yasb\styles.css
+2026-11-28 23:44:44,167 [DEBUG] [Thread-9] [root/watcher.py:88]: Stylesheet modified: c:\users\pc\.config\yasb\styles.css
+2026-11-28 23:45:56,077 [DEBUG] [Dummy-3] [windows_desktop_service/com.py:305]: Window has no app user model id
+2026-11-28 23:47:08,419 [DEBUG] [Thread-9] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:47:08,431 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:47:08,543 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:47:08,543 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:47:08,550 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:47:08,620 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:47:08,621 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:47:08,621 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:47:08,621 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+Windows fatal exception: code 0x80010108
+
+Thread 0x000036cc [Thread-9] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000739c [Thread-10] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000058e4 (most recent call first):
+  <no Python frame>
+
+Thread 0x00005e34 [BrightnessDDCPoll] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003238 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006c64 [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x00002880 [yasb-audio-visualizer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 701 in WaitForMultipleObjects
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 607 in _capture_loop
+  File "D:\a\yasb\yasb\src\core\widgets\services\audio_visualizer\loopback.py", line 561 in _capture_thread
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000076a0 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x000005fc [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005f5c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000024cc (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\windows_desktops\service.py", line 235 in _stop_thread
+  File "main.py", line 118 in main_async
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\events.py", line 94 in _run
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 307 in timerEvent
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-11-28 23:47:08,629 [INFO] [MainThread] [taskbar_window_manager/window_manager.py:213]: TaskbarWindowManager stopped
+Windows fatal exception: code 0x80010108
+
+Thread 0x000036cc [Thread-9] (most recent call first):
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 369 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\queue.py", line 199 in get
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 379 in dispatch_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 213 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x0000739c [Thread-10] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 326 in read_directory_changes
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\winapi.py", line 380 in read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 67 in _read_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\read_directory_changes.py", line 70 in queue_events
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\watchdog\observers\api.py", line 158 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000058e4 (most recent call first):
+  <no Python frame>
+
+Thread 0x00005e34 [BrightnessDDCPoll] (most recent call first):
+2026-11-28 23:47:08,632 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 376 in wait
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 671 in wait
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 266 in _ddc_poll_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00003238 [BrightnessPolicy] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\services\brightness\service.py", line 306 in _policy_message_loop
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00006c64 [SystrayHook] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 471 in WaitForSingleObject
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 335 in _wait_for_io
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 316 in _read_message
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 270 in _run_pipe_session
+  File "D:\a\yasb\yasb\src\core\widgets\services\systray\systray_hook.py", line 200 in run
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 75 in run
+
+Thread 0x000076a0 [_EventWorker] (most recent call first):
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 147 in _poll
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 72 in select
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\_windows.py", line 199 in run
+
+Thread 0x000005fc [LogPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 100 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x00005f5c [CLIPipeServer] (most recent call first):
+  File "D:\a\yasb\yasb\src\core\utils\win32\bindings\kernel32.py", line 426 in ConnectNamedPipe
+  File "D:\a\yasb\yasb\src\core\cli\server.py", line 197 in _run_server
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1025 in run
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1083 in _bootstrap_inner
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\threading.py", line 1045 in _bootstrap
+
+Thread 0x000024cc (most recent call first):
+  File "D:\a\yasb\yasb\src\core\widgets\yasb\systray.py", line 309 in _cleanup_threads
+  File "main.py", line 118 in main_async
+  File "C:\hostedtoolcache\windows\Python\3.14.10\x64\Lib\asyncio\events.py", line 94 in _run
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 307 in timerEvent
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 404 in run_forever
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\qasync\__init__.py", line 428 in run_until_complete
+  File "main.py", line 34 in main
+  File "main.py", line 137 in <module>
+  File "D:\a\yasb\yasb\venv\Lib\site-packages\freeze_core\initscripts\console.py", line 43 in run
+  File "src/freeze_core/initscripts/__startup__.py", line 147 in run
+2026-11-28 23:47:08,634 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:47:08,964 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:47:08,965 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:47:08,965 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:47:08,997 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:47:09,132 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:47:09,141 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:47:09,150 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=20)
+2026-11-28 23:47:09,151 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=32)
+2026-11-28 23:47:09,218 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:47:09,219 [WARNING] [MainThread] [root/widget_builder.py:43]: No widget config could be found for widget 'open_meteo
+2026-11-28 23:47:09,219 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:47:09,222 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:47:09,234 [WARNING] [MainThread] [root/widget_builder.py:43]: No widget config could be found for widget 'github
+2026-11-28 23:47:09,242 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:47:09,254 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:47:09,435 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:47:09,435 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:47:09,443 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:47:09,447 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:47:09,456 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:47:09,457 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:47:09,458 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:47:09,458 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:47:09,458 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:47:09,459 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:47:09,511 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:47:09,517 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:47:09,543 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:47:09,544 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:47:09,544 [ERROR] [MainThread] [root/widget_builder.py:104]: Failed to add undefined widget(s)  - The widget "github" is undefined.
+ - The widget "open_meteo" is undefined.
+2026-11-28 23:47:09,552 [DEBUG] [Dummy-7] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:47:09,553 [DEBUG] [Dummy-7] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:47:09,564 [INFO] [Dummy-8] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:47:09,566 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:47:09,567 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:47:09,590 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:47:09,609 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:47:09,816 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:47:09,816 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:49:53,008 [DEBUG] [Thread-9] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:49:53,021 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:49:53,135 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:49:53,135 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:49:53,142 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:49:53,172 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:49:53,180 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:49:53,180 [INFO] [Dummy-8] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:49:53,180 [DEBUG] [Dummy-8] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:49:53,204 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:49:53,208 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:49:53,576 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:49:53,576 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:49:53,576 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:49:53,612 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:49:53,753 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:49:53,761 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:49:53,770 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=21)
+2026-11-28 23:49:53,771 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=33)
+2026-11-28 23:49:53,859 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:49:53,860 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:49:53,865 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:49:53,895 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:49:53,912 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:49:53,925 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:49:54,109 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:49:54,114 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:49:54,115 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:49:54,116 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:49:54,116 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:49:54,116 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:49:54,121 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:49:54,121 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:49:54,131 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:49:54,135 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:49:54,196 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:49:54,204 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:49:54,231 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:49:54,231 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:49:54,233 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:49:54,233 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:49:54,279 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:49:54,284 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:49:54,285 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:49:54,292 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:49:54,307 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:49:54,526 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:49:54,526 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:50:37,148 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:50:37,160 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:50:37,264 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:50:37,264 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:50:37,271 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:50:37,300 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:50:37,308 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:50:37,308 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:50:37,308 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:50:37,333 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:50:37,336 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:50:37,670 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:50:37,671 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:50:37,671 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:50:37,704 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:50:37,844 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:50:37,852 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:50:37,862 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=22)
+2026-11-28 23:50:37,862 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=34)
+2026-11-28 23:50:37,930 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:50:37,931 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:50:37,936 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:50:37,963 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:50:37,980 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:50:37,993 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:50:38,175 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:50:38,177 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:50:38,178 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:50:38,179 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:50:38,179 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:50:38,179 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:50:38,183 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:50:38,183 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:50:38,195 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:50:38,199 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:50:38,263 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:50:38,279 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:50:38,290 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:50:38,290 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:50:38,292 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:50:38,292 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:50:38,330 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:50:38,330 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:50:38,342 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:50:38,349 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:50:38,368 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:50:38,588 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:50:38,588 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:51:03,551 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:51:03,563 [ERROR] [MainThread] [root/bar_manager.py:83]: Error loading config: while scanning a simple key
+  in "C:\Users\PC\.config\yasb\config.yaml", line 359, column 1
+could not find expected ':'
+  in "C:\Users\PC\.config\yasb\config.yaml", line 360, column 12
+2026-11-28 23:51:48,644 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:52:03,218 [DEBUG] [Thread-8] [root/watcher.py:88]: Stylesheet modified: c:\users\pc\.config\yasb\styles.css
+2026-11-28 23:52:59,387 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:52:59,390 [ERROR] [MainThread] [root/config.py:113]: The file 'C:\Users\PC\.config\yasb\config.yaml' contains Parser Error(s). Please fix:
+while parsing a block mapping
+  in "C:\Users\PC\.config\yasb\config.yaml", line 4, column 1
+expected <block end>, but found '<block mapping start>'
+  in "C:\Users\PC\.config\yasb\config.yaml", line 79, column 3
+2026-11-28 23:53:46,857 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:53:46,871 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:53:46,981 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:53:46,981 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:53:46,989 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:53:47,026 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:53:47,031 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:53:47,031 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:53:47,032 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:53:47,050 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:53:47,053 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:53:47,394 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:53:47,395 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:53:47,395 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:53:47,427 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:53:47,561 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:53:47,569 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:53:47,578 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=23)
+2026-11-28 23:53:47,579 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=35)
+2026-11-28 23:53:47,658 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:53:47,659 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:53:47,664 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:53:47,692 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:53:47,711 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:53:47,724 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:53:47,911 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:53:47,913 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:53:47,914 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:53:47,914 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:53:47,914 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:53:47,915 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:53:47,918 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:53:47,918 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:53:47,928 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:53:47,933 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:53:47,995 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:53:47,997 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:53:48,028 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:53:48,028 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:53:48,029 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:53:48,029 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:53:48,065 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:53:48,076 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:53:48,077 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:53:48,085 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:53:48,105 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:53:48,325 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:53:48,326 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
+2026-11-28 23:54:12,888 [DEBUG] [Thread-8] [root/watcher.py:94]: Config file modified: c:\users\pc\.config\yasb\config.yaml
+2026-11-28 23:54:12,900 [INFO] [MainThread] [root/controller.py:22]: Reloading Application because of config change.
+2026-11-28 23:54:13,014 [INFO] [MainThread] [cli_server/server.py:76]: Log pipe server stopped
+2026-11-28 23:54:13,014 [DEBUG] [MainThread] [cli_server/server.py:172]: CLI server stopped
+2026-11-28 23:54:13,022 [INFO] [MainThread] [root/bar_manager.py:96]: Successfully loaded updated config and re-initialised all bars.
+2026-11-28 23:54:13,050 [INFO] [MainThread] [root/bar_manager.py:114]: Stopping HotkeyListener...
+2026-11-28 23:54:13,056 [INFO] [MainThread] [root/bar_manager.py:122]: Stopping WindowsNotificationEventListener...
+2026-11-28 23:54:13,056 [INFO] [Dummy-11] [root/windows_notification.py:122]: Notification service stopped
+2026-11-28 23:54:13,057 [DEBUG] [Dummy-11] [root/windows_notification.py:205]: Unsubscribed from WNF notifications
+2026-11-28 23:54:13,079 [DEBUG] [MainThread] [systray_widget/systray.py:602]: Saving state to C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:54:13,082 [INFO] [MainThread] [root/dnd_api.py:130]: Stopping DndService...
+2026-11-28 23:54:13,430 [INFO] [MainThread] [root/log.py:106]: YASB v2.0.9
+2026-11-28 23:54:13,431 [INFO] [CLIPipeServer] [cli_server/server.py:178]: CLI server started v1.1.7
+2026-11-28 23:54:13,431 [INFO] [MainThread] [cli_server/server.py:68]: Log pipe server started
+2026-11-28 23:54:13,464 [INFO] [MainThread] [root/main.py:72]: Debug mode enabled.
+2026-11-28 23:54:13,603 [DEBUG] [Dummy-3] [virtual_desktop/interfaces.py:893]: Virtual desktop tier 26100 selected from build 26200
+2026-11-28 23:54:13,612 [INFO] [Dummy-3] [windows_desktop_service/com.py:129]: Virtual desktop COM ready (tier 26100, build 26200)
+2026-11-28 23:54:13,620 [INFO] [Dummy-3] [windows_desktop_service/notification.py:204]: Registered for virtual desktop notifications (cookie=24)
+2026-11-28 23:54:13,621 [INFO] [Dummy-3] [windows_desktop_service/notification.py:228]: Registered for window changes (cookie=36)
+2026-11-28 23:54:13,686 [DEBUG] [MainThread] [systray_hook/systray_hook.py:158]: Creating pipe \\.\pipe\yasb_systray_monitor...
+2026-11-28 23:54:13,687 [DEBUG] [SystrayHook] [systray_widget/systray.py:74]: Systray hook thread is starting...
+2026-11-28 23:54:13,692 [INFO] [yasb-audio-visualizer] [root/loopback.py:692]: Audio visualizer: loopback capture open on 'SteelSeries Sonar - Gaming (SteelSeries Sonar Virtual Audio Device)' (96000 Hz, 8 ch, 32-bit float)
+2026-11-28 23:54:13,721 [INFO] [MainThread] [root/api.py:67]: GitHubDataManager started...
+2026-11-28 23:54:13,740 [INFO] [MainThread] [root/dnd_api.py:110]: DndService initialized...
+2026-11-28 23:54:13,752 [INFO] [MainThread] [root/service.py:73]: AudioOutputService starting...
+2026-11-28 23:54:13,937 [INFO] [SystrayHook] [systray_hook/systray_hook.py:242]: Injecting into Explorer (PID: 8544)
+2026-11-28 23:54:13,943 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:260]: Waiting for DLL to connect
+2026-11-28 23:54:13,943 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:264]: DLL Connected
+2026-11-28 23:54:13,944 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Pipeline connected.
+2026-11-28 23:54:13,944 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Successfully subclassed Shell_TrayWnd
+2026-11-28 23:54:13,944 [DEBUG] [SystrayHook] [systray_hook/systray_hook.py:356]: [DLL] Watchdog active. Sleeping until host drops.
+2026-11-28 23:54:13,949 [DEBUG] [MainThread] [root/service.py:512]: BrightnessService found monitor: 65537 device=\\.\DISPLAY1
+2026-11-28 23:54:13,949 [INFO] [MainThread] [root/service.py:216]: BrightnessService started with 1 monitors
+2026-11-28 23:54:13,958 [INFO] [MainThread] [root/service.py:52]: AudioInputService starting...
+2026-11-28 23:54:13,962 [DEBUG] [BrightnessDetect] [root/service.py:445]: Monitor 65537 metadata: Odyssey G40B internal=False conn=Hdmi
+2026-11-28 23:54:14,025 [DEBUG] [BrightnessDetect] [root/service.py:378]: Monitor 65537: DDC=True scheme=False
+2026-11-28 23:54:14,033 [DEBUG] [MainThread] [root/app_bar.py:121]: Bar primary-bar Created on Screen: Odyssey G40B [Bar Height: 36px, DPI Scale: 1.0]
+2026-11-28 23:54:14,059 [INFO] [MainThread] [root/bar_manager.py:252]: Starting HotkeyListener...
+2026-11-28 23:54:14,059 [INFO] [MainThread] [root/bar_manager.py:106]: Starting WindowsNotificationEventListener...
+2026-11-28 23:54:14,061 [INFO] [MainThread] [root/watcher.py:67]: Watching directory: c:\users\pc\.config\yasb
+2026-11-28 23:54:14,061 [INFO] [MainThread] [root/watcher.py:108]: Created file watcher
+2026-11-28 23:54:14,111 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+e
+2026-11-28 23:54:14,124 [DEBUG] [Dummy-10] [root/hotkeys.py:190]: Registered hotkey alt+space
+2026-11-28 23:54:14,125 [INFO] [MainThread] [root/update_service.py:448]: Background update checker started
+2026-11-28 23:54:14,133 [INFO] [Dummy-11] [root/windows_notification.py:188]: Notification service started (WNF_SHEL_NOTIFICATION_TOTAL)
+2026-11-28 23:54:14,156 [DEBUG] [MainThread] [systray_widget/systray.py:620]: Loading state from C:\Users\PC\AppData\Local\YASB\systray_state_EKLTDODYSSEYG40B810244692.json
+2026-11-28 23:54:14,378 [DEBUG] [MainThread] [systray_widget/systray.py:262]: Sending TaskbarCreated message: 49332
+2026-11-28 23:54:14,378 [DEBUG] [MainThread] [systray_widget/systray.py:264]: Systray icons refreshed
